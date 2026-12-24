@@ -35,4 +35,4 @@ My Learning objective
 - Produce professional technical documentation.
 
 Documentation
-This respository will be pdayed throughout the project with architecture diagrams, configuration procedures, troubleshooting reports, automation scripts, and lessons learned 
+This respository will be updated throughout the project with architecture diagrams, configuration procedures, troubleshooting reports, automation scripts, and lessons learned 

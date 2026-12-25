@@ -1,13 +1,17 @@
 # Virtualization fundamentals: 
    ## Host Vs Guest
     **Host:** A physical computer providing computing resources.
+    
     **Guest:** A virtual machine that's running its own operating system using resources the host allocates.
   
   ### My understanding: My desktop would be the Host of my VMs so created guest(s) will use my desktop resources that I allocate. 
 
   ## Virtualization and it's purpose
     **What is virtualization?:** to my understanding Virtualizations is technology that allows people to create multiple virtual machines with their own operating systems using resources from the machine that is hosting.
-    **why would an enterprise Use Virtualization?:** I see enterprises using virtualization to create a cost efficient workspace (reduce hardware, electricity, cooling, and maintenance). Its cheaper to buy one computer with enough resources to run 50 virtual machines then buying 50 separate computers.
+    
+    **why would an enterprise Use Virtualization?:** I see enterprises using virtualization to create a cost efficient workspace (reduce hardware, electricity, cooling, and maintenance). Its cheaper to buy one computer 
+    with enough resources to run 50 virtual machines then buying 50 separate computers.
+    
     **virtualization & My Home lab:** My whole goal for this project is to create a replica of an business and how its like to operate, design, and implement Technical issues and solutions. I don't have access or the money to buy multiple machines to represent a system to monitor after so i resulted to virtualization.
 
   ### My Understanding: Virtualization is a technology and Hyper-V is a Hypervisor that will allow me to use my desktop as a host and to allocate my desktop resources to create an enterprise workplace environment with guests to simulate and practice designing, configuring, managing, and troubleshooting It infrastructure. 

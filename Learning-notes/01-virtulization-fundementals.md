@@ -68,3 +68,6 @@
 
     **My Understanding** At first i thought checkpoints and backups were the same but after researching and learning they are very different. I understand the i should treat checkpoints as an undo button for my VM configuration.  
 
+## Notes 
+   **redundancy:** Means having additional components or resources that can maintain functionality id another component fails. 
+   **Incremental backup Vs differential:** Incremental saves changes from the previous backup and Differential save changes since the last FULL backup 
